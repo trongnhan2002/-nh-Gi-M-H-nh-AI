@@ -1,0 +1,69 @@
+{
+  "Step_1": {
+    "Python": "3.13.18",
+    "BCFtools": "bcftools 1.25",
+    "Tabix/HTSlib": "tabix (htslib) 1.25",
+    "BEDTools": "bedtools v2.31.1",
+    "Aria2c": "aria2 version 1.37.0",
+    "Polars": "1.35.2",
+    "Pandas": "2.2.3",
+    "OpenPyXL": "3.1.5",
+    "XlsxWriter": "3.3.4",
+    "Colab_Pro_Hardware": "vCPU: 2 | RAM: 10.2/12.7 GB | SSD /content: 225.7/225.8 GB trống"
+  },
+  "Step_2": {
+    "Python": "3.13.18",
+    "DuckDB": "1.3.2",
+    "Polars": "1.35.2",
+    "Pandas": "2.2.3",
+    "OpenPyXL": "3.1.5",
+    "XlsxWriter": "3.3.4",
+    "Aria2c": "aria2 version 1.37.0",
+    "Colab_Pro_Hardware": "vCPU: 2 | RAM: 10.6/12.7 GB (DuckDB limit: 8 GB) | SSD trống: 222.0 GB"
+  },
+  "Step_3": {
+    "Python": "3.13.18",
+    "DuckDB": "1.3.2",
+    "Polars": "1.35.2",
+    "Pandas": "2.2.3",
+    "NumPy": "2.4.6",
+    "OpenPyXL": "3.1.5",
+    "XlsxWriter": "3.3.4",
+    "Aria2c": "aria2 version 1.37.0",
+    "Colab_Pro_Hardware": "vCPU: 2 (ESM1b workers: 2) | RAM: 9.3/12.7 GB (DuckDB: 8 GB) | SSD trống: 221.3 GB"
+  },
+  "Step_4": {
+    "Python": "3.13.18",
+    "Polars": "1.35.2",
+    "Pandas": "2.2.3",
+    "NumPy": "2.4.6",
+    "SciPy": "1.16.3",
+    "statsmodels": "0.15.0",
+    "OpenPyXL": "3.1.5",
+    "XlsxWriter": "3.3.4",
+    "Colab_Pro_Hardware": "vCPU: 2 | RAM: 7.8/12.7 GB | SSD trống: 220.9 GB"
+  },
+  "Step_5": {
+    "Python": "3.13.18",
+    "Polars": "1.35.2",
+    "Pandas": "2.2.3",
+    "NumPy": "2.4.6",
+    "SciPy": "1.16.3",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.6.1",
+    "OpenPyXL": "3.1.5",
+    "XlsxWriter": "3.3.4",
+    "Colab_Pro_Hardware": "vCPU: 2 | RAM: 7.0/12.7 GB | SSD trống: 220.8 GB"
+  },
+  "Step_6": {
+    "Python": "3.13.18",
+    "Polars": "1.35.2",
+    "Pandas": "2.2.3",
+    "NumPy": "2.4.6",
+    "Matplotlib": "3.10.0",
+    "Seaborn": "0.13.2",
+    "Pillow": "11.3.0",
+    "OpenPyXL": "3.1.5",
+    "Colab_Pro_Hardware": "vCPU: 2 | RAM: 6.0/12.7 GB | SSD trống: 220.8 GB"
+  }
+}
